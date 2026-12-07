@@ -6,5 +6,6 @@ public class SampleGithubTest {
 	@Test
    public void sampleTest() {
 		System.out.println("Sample Test");
+		System.out.println("make some changes");
 	}
 }
