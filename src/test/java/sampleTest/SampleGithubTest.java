@@ -1,5 +1,10 @@
 package sampleTest;
 
-public class SampleGithubTest {
+import org.testng.annotations.Test;
 
+public class SampleGithubTest {
+	@Test
+   public void sampleTest() {
+		System.out.println("Sample Test");
+	}
 }
